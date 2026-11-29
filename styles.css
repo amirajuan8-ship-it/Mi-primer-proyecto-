@@ -1,0 +1,77 @@
+
+body {
+    background-color: #F5EFE6;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #654321;
+    font-size: 55px;
+    font-weight: bold;
+}
+
+p {
+    color: #70543E;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* TARJETA */
+.tarjeta {
+    background-color: white;
+    padding: 50px;
+    border-radius: 20px;
+    max-width: 550px;
+    margin: 80px auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* TITULO */
+.tarjeta h1 {
+    color: #654321;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* SUBTITULO */
+.tarjeta h2 {
+    color: #A07850;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+button {
+    background-color: #654321;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #A07850;
+}
+/* ESTILO DE LAS SECCIONES */
+
+section h2 {
+    color: #654321;
+}
+
+section p {
+    color: #70543E;
+}
+
+.lista-conocimientos span {
+    color: #654321;
+}
+
+.proyecto h3 {
+    color: #654321;
+}
+
+.proyecto p {
+    color: #70543E;
+}
